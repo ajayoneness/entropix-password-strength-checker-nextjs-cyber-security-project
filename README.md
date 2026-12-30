@@ -6,7 +6,9 @@ A cyber security web app that tells you how guessable a password is, whether it 
 
 **Get the full source code:** [Entropix on CodeAj Marketplace](https://projects.codeaj.com/projects/entropix-password-strength-breach-checker-nextjs/)
 
-**Watch the demo:** [Entropix demo on YouTube](https://youtu.be/SnOHkwlje94)
+## Demo video
+
+[![Entropix password strength checker demo video](https://img.youtube.com/vi/SnOHkwlje94/maxresdefault.jpg)](https://youtu.be/SnOHkwlje94)
 
 > This repository is a project overview. The source code is not stored here. It's available from the listing linked above.
 
